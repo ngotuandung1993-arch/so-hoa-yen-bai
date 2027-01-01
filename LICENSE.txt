@@ -1,0 +1,14 @@
+SỐ HÓA YÊN BÁI
+Bản quyền © 2027 Ngô Tuấn Dũng. Giữ mọi quyền.
+
+ĐƯỢC LÀM, không phải xin phép:
+- Dùng miễn phí cho công việc, học tập, cá nhân.
+- Tải về, chuyển nguyên bản tệp cho người khác cùng dùng.
+
+PHẢI XIN PHÉP VÀ ĐƯỢC ĐỒNG Ý TRƯỚC, qua ngotuandung1993@gmail.com:
+- Sao chép một phần hay toàn bộ mã nguồn, giao diện để làm phần mềm khác.
+- Sửa đổi, đổi tên, bỏ dòng bản quyền.
+- Đăng lại trên trang khác, bán hoặc thu tiền.
+
+Phần mềm cung cấp nguyên trạng. Người dùng tự soát kết quả với bản gốc.
+Các thư viện mã nguồn mở đi kèm thuộc về tác giả của chúng, theo giấy phép ghi ở cuối trang phần mềm.
